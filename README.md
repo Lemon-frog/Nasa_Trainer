@@ -1,5 +1,12 @@
 # Nasa Trainer
 
+[![GitHub stars](https://img.shields.io/github/stars/Lemon-frog/Nasa_Trainer?style=for-the-badge)](https://github.com/Lemon-frog/Nasa_Trainer/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/Lemon-frog/Nasa_Trainer?style=for-the-badge)](https://github.com/Lemon-frog/Nasa_Trainer/forks)
+[![GitHub issues](https://img.shields.io/github/issues/Lemon-frog/Nasa_Trainer?style=for-the-badge)](https://github.com/Lemon-frog/Nasa_Trainer/issues)
+[![HTML](https://img.shields.io/badge/HTML-5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+[![CSS](https://img.shields.io/badge/CSS-3-1572B6?style=for-the-badge&logo=css&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+
 A browser-based educational simulation designed to teach the basics of mission planning for a Mars outpost. Players must balance power, food, air, and radiation risk while making critical decisions that reflect real-world constraints faced by astronauts and mission planners.
 
 ## Why this project exists
